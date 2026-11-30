@@ -11,7 +11,7 @@ Trabajo de la asignatura *Desarrollo de aplicaciones web* (Corporación Universi
 | API (Render) | https://reservaterque-api.onrender.com/api |
 | Documentación Swagger | https://reservaterque-api.onrender.com/api/docs |
 
-El documento de la actividad (Word, APA 7) está en [`docs/`](docs/).
+El documento de la actividad (Word, APA 7) es [Actividad4_ReservaTerque_JoseManuelSanchez.docx](Actividad4_ReservaTerque_JoseManuelSanchez.docx).
 
 ## Arquitectura
 
